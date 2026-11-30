@@ -860,7 +860,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2026arXiv260726149S
   best_url: https://doi.org/10.48550/arXiv.2607.26149
   refereed: false
-  citations: 10
+  citations: 12
   month: ''
   month_num: '07'
   sortdate: '2026-07-31'
@@ -1354,7 +1354,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2026ApJS..285....9S
   best_url: https://doi.org/10.3847/1538-4365/ae4697
   refereed: true
-  citations: 124
+  citations: 129
   month: jul
   month_num: '07'
   sortdate: '2026-07-15'
@@ -2090,7 +2090,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2026AJ....171...52K
   best_url: https://doi.org/10.3847/1538-3881/ae0576
   refereed: true
-  citations: 161
+  citations: 167
   month: jan
   month_num: '01'
   sortdate: '2026-01-15'
@@ -2320,6 +2320,92 @@
   best_url: https://doi.org/10.18727/0722-6691/5417
   refereed: false
   citations: 1
+  month: jan
+  month_num: '01'
+  sortdate: '2026-01-01'
+  tags:
+  - bloem
+- bibcode: 2026IAUS..402...62R
+  title: Spectroscopic Surveys of Massive Stars (and their Local Environment) in the
+    Sloan Digital Sky Survey
+  authors:
+  - Román-Zúñiga, C.
+  - Zari, E.
+  - Villaseñor, J.
+  - Villa-Durango, M.
+  - Roman-Lopes, A.
+  - Tkachenko, A.
+  - Kounkel, M.
+  - Blanc, G.
+  - Lugo-Aranda, A.
+  authors_html: C. Román-Zúñiga; E. Zari; <strong>J. Villaseñor</strong>; M. Villa-Durango;
+    A. Roman-Lopes; A. Tkachenko; M. Kounkel; G. Blanc; A. Lugo-Aranda
+  authors_short_html: C. Román-Zúñiga; E. Zari; <strong>J. Villaseñor</strong>; M.
+    Villa-Durango; A. Roman-Lopes; A. Tkachenko; M. Kounkel; G. Blanc, <em>et&nbsp;al.</em>
+  authors_display:
+  - C. Román-Zúñiga
+  - E. Zari
+  - J. Villaseñor
+  - M. Villa-Durango
+  - A. Roman-Lopes
+  - A. Tkachenko
+  - M. Kounkel
+  - G. Blanc
+  - A. Lugo-Aranda
+  me_index: 2
+  n_authors: 9
+  year: '2026'
+  pub: IAU Symposium
+  volume: '402'
+  page: '62'
+  page_range: '6'
+  doi: 10.1017/S1743921326106292
+  arxiv: ''
+  adsurl: https://ui.adsabs.harvard.edu/abs/2026IAUS..402...62R
+  best_url: https://doi.org/10.1017/S1743921326106292
+  refereed: false
+  citations: 0
+  month: jan
+  month_num: '01'
+  sortdate: '2026-01-01'
+  tags:
+  - sdssv
+- bibcode: 2026IAUS..402...44V
+  title: 'The binary landscape of massive stars at low Z: Insights from the BLOeM
+    Campaign'
+  authors:
+  - Villaseñor, J. I.
+  - Sana, H.
+  - Bodensteiner, J.
+  - Britavskiy, N.
+  - Patrick, L. R.
+  - Shenar, T.
+  - BLOeM Collaboration
+  authors_html: <strong>J. I. Villaseñor</strong>; H. Sana; J. Bodensteiner; N. Britavskiy;
+    L. R. Patrick; T. Shenar; BLOeM Collaboration
+  authors_short_html: <strong>J. I. Villaseñor</strong>; H. Sana; J. Bodensteiner;
+    N. Britavskiy; L. R. Patrick; T. Shenar; BLOeM Collaboration
+  authors_display:
+  - J. I. Villaseñor
+  - H. Sana
+  - J. Bodensteiner
+  - N. Britavskiy
+  - L. R. Patrick
+  - T. Shenar
+  - BLOeM Collaboration
+  me_index: 0
+  n_authors: 7
+  year: '2026'
+  pub: IAU Symposium
+  volume: '402'
+  page: '44'
+  page_range: '4'
+  doi: 10.1017/S1743921325103785
+  arxiv: ''
+  adsurl: https://ui.adsabs.harvard.edu/abs/2026IAUS..402...44V
+  best_url: https://doi.org/10.1017/S1743921325103785
+  refereed: false
+  citations: 0
   month: jan
   month_num: '01'
   sortdate: '2026-01-01'
@@ -2622,7 +2708,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025NatAs...9.1337S
   best_url: https://doi.org/10.1038/s41550-025-02610-x
   refereed: true
-  citations: 61
+  citations: 62
   month: sep
   month_num: 09
   sortdate: '2025-09-15'
@@ -2673,7 +2759,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...701A...9M
   best_url: https://doi.org/10.1051/0004-6361/202452504
   refereed: true
-  citations: 16
+  citations: 17
   month: sep
   month_num: 09
   sortdate: '2025-09-15'
@@ -2771,7 +2857,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...698A..41V
   best_url: https://doi.org/10.1051/0004-6361/202453166
   refereed: true
-  citations: 27
+  citations: 28
   month: jun
   month_num: '06'
   sortdate: '2025-06-15'
@@ -3102,7 +3188,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...698A..38B
   best_url: https://doi.org/10.1051/0004-6361/202452623
   refereed: true
-  citations: 29
+  citations: 31
   month: jun
   month_num: '06'
   sortdate: '2025-06-15'
@@ -3363,7 +3449,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2024A&A...690A.289S
   best_url: https://doi.org/10.1051/0004-6361/202451586
   refereed: true
-  citations: 61
+  citations: 62
   month: oct
   month_num: '10'
   sortdate: '2024-10-15'
@@ -3515,7 +3601,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2023MNRAS.525.5121V
   best_url: https://doi.org/10.1093/mnras/stad2533
   refereed: true
-  citations: 37
+  citations: 38
   month: nov
   month_num: '11'
   sortdate: '2023-11-15'
@@ -3683,7 +3769,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2022A&A...658A..69B
   best_url: https://doi.org/10.1051/0004-6361/202141037
   refereed: true
-  citations: 83
+  citations: 84
   month: feb
   month_num: '02'
   sortdate: '2022-02-15'
