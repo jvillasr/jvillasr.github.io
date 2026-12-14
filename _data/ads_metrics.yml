@@ -1,15 +1,15 @@
-as_of: '2026-12-07'
+as_of: '2026-12-14'
 delta_year: 2026
 metrics:
-  total_papers: 36
-  total_citations: 902
+  total_papers: 37
+  total_citations: 906
   h_index: 16
   g_index: 30
   deltas:
-    total_papers: 15
-    total_citations: 565
+    total_papers: 16
+    total_citations: 569
     h_index: 7
-    g_index: 12
+    g_index: 13
 plots:
   papers_per_year:
   - year: 2016
@@ -33,7 +33,7 @@ plots:
   - year: 2025
     value: 8
   - year: 2026
-    value: 15
+    value: 16
   citations_per_year:
   - year: 2017
     value: 1
@@ -54,7 +54,7 @@ plots:
   - year: 2025
     value: 184
   - year: 2026
-    value: 565
+    value: 569
   reads_per_year:
   - year: 2016
     value: 66
@@ -77,7 +77,7 @@ plots:
   - year: 2025
     value: 5281
   - year: 2026
-    value: 4761
+    value: 4806
   indices_per_year:
   - year: 2016
     h_index: 0
@@ -131,6 +131,6 @@ plots:
     read10_index: 183
   - year: 2026
     h_index: 16
-    g_index: 29
+    g_index: 30
     i10_index: 19
-    read10_index: 161
+    read10_index: 159

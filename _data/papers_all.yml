@@ -1,3 +1,65 @@
+- bibcode: 2026arXiv261204310S
+  title: Untangling binary star systems with single-epoch APOGEE spectra
+  authors:
+  - Seeburger, Rhys
+  - Saydjari, Andrew K.
+  - Rix, Hans-Walter
+  - Müller-Horn, Johanna
+  - El-Badry, Kareem
+  - Villaseñor, Jaime
+  - Li, Jiadong
+  - Pennell, Ben
+  - Moni Bidin, Christian
+  - Kollmeier, Juna
+  - Lane, Richard
+  - Lopes, Alexandre Roman
+  - Saad, Serat
+  - Samantaray, Abhinna Sundar
+  - Sánchez-Sanjuán, Sergio
+  - Tkachenko, Andrew
+  - Fernández-Trincado, José G.
+  authors_html: Rhys Seeburger; Andrew K. Saydjari; Hans-Walter Rix; Johanna Müller-Horn;
+    Kareem El-Badry; <strong>Jaime Villaseñor</strong>; Jiadong Li; Ben Pennell; Christian
+    Moni Bidin; Juna Kollmeier; Richard Lane; Alexandre Roman Lopes; Serat Saad; Abhinna
+    Sundar Samantaray; Sergio Sánchez-Sanjuán; Andrew Tkachenko; José G. Fernández-Trincado
+  authors_short_html: Rhys Seeburger; Andrew K. Saydjari; Hans-Walter Rix; Johanna
+    Müller-Horn; Kareem El-Badry; <strong>Jaime Villaseñor</strong>; Jiadong Li; Ben
+    Pennell, <em>et&nbsp;al.</em>
+  authors_display:
+  - Rhys Seeburger
+  - Andrew K. Saydjari
+  - Hans-Walter Rix
+  - Johanna Müller-Horn
+  - Kareem El-Badry
+  - Jaime Villaseñor
+  - Jiadong Li
+  - Ben Pennell
+  - Christian Moni Bidin
+  - Juna Kollmeier
+  - Richard Lane
+  - Alexandre Roman Lopes
+  - Serat Saad
+  - Abhinna Sundar Samantaray
+  - Sergio Sánchez-Sanjuán
+  - Andrew Tkachenko
+  - José G. Fernández-Trincado
+  me_index: 5
+  n_authors: 17
+  year: '2026'
+  pub: arXiv e-prints
+  volume: ''
+  page: arXiv:2612.04310
+  page_range: ''
+  doi: 10.48550/arXiv.2612.04310
+  arxiv: '2612.04310'
+  adsurl: https://ui.adsabs.harvard.edu/abs/2026arXiv261204310S
+  best_url: https://doi.org/10.48550/arXiv.2612.04310
+  refereed: false
+  citations: 0
+  month: ''
+  month_num: '12'
+  sortdate: '2026-12-31'
+  tags: []
 - bibcode: 2026arXiv261135632R
   title: Stellar parameters for ~65,000 OB Stars in the Galactic Disk from SDSS-V
   authors:
@@ -71,6 +133,44 @@
   sortdate: '2026-11-31'
   tags:
   - sdssv
+- bibcode: 2026A&A...715A.454S
+  title: 'Faint companions to hot stars: Spectroscopic detection sensitivity and implications
+    for survey design'
+  authors:
+  - Shahaf, Sahar
+  - Rix, Hans-Walter
+  - Müller-Horn, Johanna
+  - Villaseñor, Jaime I.
+  - Shenar, Tomer
+  - Seeburger, Rhys
+  authors_html: Sahar Shahaf; Hans-Walter Rix; Johanna Müller-Horn; <strong>Jaime
+    I. Villaseñor</strong>; Tomer Shenar; Rhys Seeburger
+  authors_short_html: Sahar Shahaf; Hans-Walter Rix; Johanna Müller-Horn; <strong>Jaime
+    I. Villaseñor</strong>; Tomer Shenar; Rhys Seeburger
+  authors_display:
+  - Sahar Shahaf
+  - Hans-Walter Rix
+  - Johanna Müller-Horn
+  - Jaime I. Villaseñor
+  - Tomer Shenar
+  - Rhys Seeburger
+  me_index: 3
+  n_authors: 6
+  year: '2026'
+  pub: Astronomy and Astrophysics
+  volume: '715'
+  page: A454
+  page_range: ''
+  doi: 10.1051/0004-6361/202661958
+  arxiv: '2610.33225'
+  adsurl: https://ui.adsabs.harvard.edu/abs/2026A&A...715A.454S
+  best_url: https://doi.org/10.1051/0004-6361/202661958
+  refereed: true
+  citations: 0
+  month: nov
+  month_num: '11'
+  sortdate: '2026-11-15'
+  tags: []
 - bibcode: 2026A&A...715A.125M
   title: A Galactic intermediate-mass stripped star with Wolf-Rayet-like wind
   authors:
@@ -139,44 +239,6 @@
   month: nov
   month_num: '11'
   sortdate: '2026-11-15'
-  tags: []
-- bibcode: 2026arXiv261033225S
-  title: Faint Companions to Hot Stars. Spectroscopic Detection Sensitivity and Implications
-    for Survey Design
-  authors:
-  - Shahaf, Sahar
-  - Rix, Hans-Walter
-  - Müller-Horn, Johanna
-  - Villaseñor, Jaime I.
-  - Shenar, Tomer
-  - Seeburger, Rhys
-  authors_html: Sahar Shahaf; Hans-Walter Rix; Johanna Müller-Horn; <strong>Jaime
-    I. Villaseñor</strong>; Tomer Shenar; Rhys Seeburger
-  authors_short_html: Sahar Shahaf; Hans-Walter Rix; Johanna Müller-Horn; <strong>Jaime
-    I. Villaseñor</strong>; Tomer Shenar; Rhys Seeburger
-  authors_display:
-  - Sahar Shahaf
-  - Hans-Walter Rix
-  - Johanna Müller-Horn
-  - Jaime I. Villaseñor
-  - Tomer Shenar
-  - Rhys Seeburger
-  me_index: 3
-  n_authors: 6
-  year: '2026'
-  pub: arXiv e-prints
-  volume: ''
-  page: arXiv:2610.33225
-  page_range: ''
-  doi: 10.48550/arXiv.2610.33225
-  arxiv: '2610.33225'
-  adsurl: https://ui.adsabs.harvard.edu/abs/2026arXiv261033225S
-  best_url: https://doi.org/10.48550/arXiv.2610.33225
-  refereed: false
-  citations: 0
-  month: ''
-  month_num: '10'
-  sortdate: '2026-10-31'
   tags: []
 - bibcode: 2026arXiv261017253M
   title: An upper limit on Galactic OB+black hole binaries from SDSS-V
@@ -1427,7 +1489,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2026ApJS..285....9S
   best_url: https://doi.org/10.3847/1538-4365/ae4697
   refereed: true
-  citations: 128
+  citations: 127
   month: jul
   month_num: '07'
   sortdate: '2026-07-15'
@@ -2163,7 +2225,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2026AJ....171...52K
   best_url: https://doi.org/10.3847/1538-3881/ae0576
   refereed: true
-  citations: 170
+  citations: 171
   month: jan
   month_num: '01'
   sortdate: '2026-01-15'
@@ -2781,7 +2843,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025NatAs...9.1337S
   best_url: https://doi.org/10.1038/s41550-025-02610-x
   refereed: true
-  citations: 62
+  citations: 64
   month: sep
   month_num: 09
   sortdate: '2025-09-15'
@@ -2832,7 +2894,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...701A...9M
   best_url: https://doi.org/10.1051/0004-6361/202452504
   refereed: true
-  citations: 19
+  citations: 18
   month: sep
   month_num: 09
   sortdate: '2025-09-15'
@@ -2930,7 +2992,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...698A..41V
   best_url: https://doi.org/10.1051/0004-6361/202453166
   refereed: true
-  citations: 28
+  citations: 29
   month: jun
   month_num: '06'
   sortdate: '2025-06-15'
@@ -3032,7 +3094,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...698A..40B
   best_url: https://doi.org/10.1051/0004-6361/202452963
   refereed: true
-  citations: 20
+  citations: 21
   month: jun
   month_num: '06'
   sortdate: '2025-06-15'
@@ -3616,7 +3678,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2024A&A...688A.141L
   best_url: https://doi.org/10.1051/0004-6361/202450583
   refereed: true
-  citations: 6
+  citations: 7
   month: aug
   month_num: 08
   sortdate: '2024-08-15'
