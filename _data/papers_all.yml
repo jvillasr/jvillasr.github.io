@@ -1489,7 +1489,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2026ApJS..285....9S
   best_url: https://doi.org/10.3847/1538-4365/ae4697
   refereed: true
-  citations: 127
+  citations: 129
   month: jul
   month_num: '07'
   sortdate: '2026-07-15'
@@ -2225,7 +2225,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2026AJ....171...52K
   best_url: https://doi.org/10.3847/1538-3881/ae0576
   refereed: true
-  citations: 171
+  citations: 173
   month: jan
   month_num: '01'
   sortdate: '2026-01-15'
@@ -2843,7 +2843,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025NatAs...9.1337S
   best_url: https://doi.org/10.1038/s41550-025-02610-x
   refereed: true
-  citations: 64
+  citations: 62
   month: sep
   month_num: 09
   sortdate: '2025-09-15'
@@ -2992,7 +2992,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...698A..41V
   best_url: https://doi.org/10.1051/0004-6361/202453166
   refereed: true
-  citations: 29
+  citations: 28
   month: jun
   month_num: '06'
   sortdate: '2025-06-15'
@@ -3094,7 +3094,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2025A&A...698A..40B
   best_url: https://doi.org/10.1051/0004-6361/202452963
   refereed: true
-  citations: 21
+  citations: 20
   month: jun
   month_num: '06'
   sortdate: '2025-06-15'
@@ -3584,7 +3584,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2024A&A...690A.289S
   best_url: https://doi.org/10.1051/0004-6361/202451586
   refereed: true
-  citations: 63
+  citations: 62
   month: oct
   month_num: '10'
   sortdate: '2024-10-15'
@@ -3678,7 +3678,7 @@
   adsurl: https://ui.adsabs.harvard.edu/abs/2024A&A...688A.141L
   best_url: https://doi.org/10.1051/0004-6361/202450583
   refereed: true
-  citations: 7
+  citations: 6
   month: aug
   month_num: 08
   sortdate: '2024-08-15'
