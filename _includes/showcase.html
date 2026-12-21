@@ -1,15 +1,18 @@
 <section class="hero is-fullheight has-text-centered" id="hero">
+  {% assign orbit_poster = '/assets/orbit/poster.jpg' | relative_url %}
+  <div class="binary-sky" aria-hidden="true">
+    <div class="orbit" style="background-image:url('{{ orbit_poster }}')">
+      <video autoplay muted loop playsinline preload="none" poster="{{ orbit_poster }}"
+        data-webm="{{ '/assets/orbit/binary.webm' | relative_url }}"
+        data-mp4="{{ '/assets/orbit/binary.mp4' | relative_url }}"></video>
+    </div>
+  </div>
   <div class="hero-body">
     <div class="container">
-      <h1 class="title has-text-white is-size-1 is-uppercase has-text-weight-bold">
-        {{site.title}}
-      </h1>
-      <h3 class="subtitle has-text-white-bis is-uppercase has-text-weight-medium is-marginless">
-        {{site.description}}
-      </h3>
-      <hr>
-      <a href="{{site.url}}{{site.baseurl}}/#research"
-        class="button is-white is-rounded is-outlined is-uppercase has-text-weight-normal">Explore research</a>
+      <h1 class="title has-text-white is-uppercase has-text-weight-bold">{{ site.title }}</h1>
+      <p class="subtitle has-text-white-bis is-uppercase has-text-weight-medium">{{ site.description }}</p>
+      <a href="#research" class="button is-white is-rounded is-outlined is-uppercase has-text-weight-normal">Explore research</a>
     </div>
   </div>
 </section>
+<script defer src="{{ '/assets/js/orbit.js' | relative_url }}"></script>
